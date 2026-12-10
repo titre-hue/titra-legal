@@ -77,7 +77,7 @@ Agent M sp. z o.o., an independent company registered in Poland. Pages on titrap
 - [titra help](https://titrapp.com/help/): How titra behaves, part by part: dose reminders, the injection-site map, your data, and what is free. Each article is checked against the app and dated. Updated 2026-11-16.
 - [How titra dose reminders work](https://titrapp.com/help/how-dose-reminders-work/): How the due date is worked out, what happens after a missed dose, how far ahead reminders are planned and what they show on the lock screen. Updated 2026-11-16.
 - [How the injection-site map works in titra](https://titrapp.com/help/injection-site-map/): The ten sites, what each mark on the map means, how the suggested site is worked out, the zoomed grid and the keep-clear ring. Updated 2026-11-16.
-- [Your titra data: where it lives, export, delete](https://titrapp.com/help/your-data-export-and-delete/): What is stored on the phone, what leaves it and when, what cloud backup does, how CSV export works, and what each of the two delete buttons removes. Updated 2026-11-16.
+- [Your titra data: where it lives, export, delete](https://titrapp.com/help/your-data-export-and-delete/): What is stored on the phone, what leaves it and when, what cloud backup does, how CSV export works, and what each of the two delete buttons removes. Updated 2026-12-10.
 - [What is free in titra and what titra+ adds](https://titrapp.com/help/free-and-titra-plus/): The full list of what titra does for free, what the optional titra+ subscription adds, how it is billed and what happens if you stop. Updated 2026-11-16.
 
 ## Other languages
@@ -564,7 +564,7 @@ No. The site step is part of the dose log for injected medicines only.
 
 URL: https://titrapp.com/help/your-data-export-and-delete/
 
-Updated: 2026-11-16
+Updated: 2026-12-10
 
 Your log is stored on your phone. It is uploaded in one case: when you have titra+ and sign in for cloud backup. You can export it for free and delete it whenever you like.
 
@@ -580,7 +580,7 @@ Your medication, doses, injection sites, pain scores, weights, side effects, dai
 
 | What | When | Where it goes |
 |---|---|---|
-| Your log and treatment settings (medication, current dose, starting and goal weight, reminder time) | Only if you have titra+ and sign in for cloud backup | Google Firebase: Authentication and Cloud Firestore |
+| Your log and treatment settings (medication, current dose, starting and goal weight, reminder time, treatment status, the date of your last dose and your weight when you stopped or paused, the weight range you chose to hold after your last dose, and whether the weight-range notification is on) | Only if you have titra+ and sign in for cloud backup | Google Firebase: Authentication and Cloud Firestore |
 | Email address and account ID | Only if you create an account | Firebase Authentication |
 | Crash reports: what went wrong, device model, system and app version, and your account ID if signed in. No health entries. | When the app crashes or records an error. This is always on. | Firebase Crashlytics |
 | Usage events such as "dose logged". No doses, weights or symptoms. | Only if you switch on Share anonymous usage data, which is off by default | Google Analytics for Firebase |
